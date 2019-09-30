@@ -21,7 +21,7 @@ Here is a list of short and long term goals as they relate to the mod. Things ma
 ### 1. Improve waypoint system 
 - Add ability to put down modules in both ZEUS and EDEN
 - Add customization settings on waypoints and modules
-- Add rushing and taskCamp waypoints 
+- Add rushing, retreating and taskCamp waypoints 
 
 ***
 
