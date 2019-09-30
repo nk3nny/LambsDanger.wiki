@@ -12,6 +12,10 @@ Here is a list of short and long term goals as they relate to the mod. Things ma
 ### Version 1.5
  - Add CBA settings 
 
+### Video and documentation
+- Add documentation of FSM features
+- Add video showcases
+
 ## Long term wishes and plans 
 
 ### 1. Improve waypoint system 
