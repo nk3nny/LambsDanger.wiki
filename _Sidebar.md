@@ -1,1 +1,1 @@
-Future goals
+[Future goals](https://github.com/nk3nny/LambsDanger/wiki/Future-goals)
