@@ -5,3 +5,5 @@
 [Event handlers](https://github.com/nk3nny/LambsDanger/wiki/Event-handlers)
 
 [Future goals](https://github.com/nk3nny/LambsDanger/wiki/Future-goals)
+
+[Development Team](https://github.com/nk3nny/LambsDanger/wiki/Development-team)
