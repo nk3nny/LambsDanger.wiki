@@ -9,7 +9,7 @@ Here is a list of short and long term goals as they relate to the mod. Things ma
  - Misc gameplay tweaks 
 
 
-### Version 1.5
+### Version 2.0
  - Add CBA settings 
 
 ### Video and documentation
