@@ -1,4 +1,4 @@
-# LAMBS Danger FSM - Development team 
+# LAMBS Danger FSM - development team 
 
 ### Team 
 The core LAMBS Danger FSM design team consists of: 
