@@ -1,3 +1,5 @@
+# Mod mechanisms - variables and functions
+
 ## Variables
 The mod adds a few unique variables to individual units and groups to read information and to enable control. 
 
