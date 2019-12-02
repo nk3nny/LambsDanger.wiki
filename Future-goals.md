@@ -1,4 +1,4 @@
-# Design and release plans
+# Design goals and release plans
 Here is a list of short and long term goals as they relate to the mod. Things marked **WISHLIST** are currently outside the scope of my own abilities. 
 
 
