@@ -1,6 +1,4 @@
-# Mod mechanisms - variables and functions
-
-## Variables
+# LAMBS Danger FSM - variables and functions
 The mod adds a few unique variables to individual units and groups to read information and to enable control. 
 
 ### Group variables
