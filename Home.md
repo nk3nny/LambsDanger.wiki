@@ -18,7 +18,11 @@ Improvements to the AI are made with the explicit intention of adding distinct *
 
 The best or fastest action is not always appropriate.  AI behavior becomes less robotic if approached from a philosophy of *fuzzy predictability*. This is a way of simulating human behavior within the limits of ARMA 3. Predictability comes from states may be interpreted by observing animations, stance changes, and patterns of movement. Fuzziness come from the depth of the simulation and flow of knowledge present in AI decision making processes. 
 
+
 # Requirements 
 LAMBS danger fsm requires the latest version of [CBA](https://github.com/CBATeam/CBA_A3).
 
 [ACE3](https://github.com/acemod/ACE3) is fully supported. 
+
+# Releases
+The latest official release is available from the STEAM WORKSHOP. <-- LINK HERE
