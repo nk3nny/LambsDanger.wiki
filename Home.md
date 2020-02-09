@@ -25,4 +25,4 @@ LAMBS danger fsm requires the latest version of [CBA](https://github.com/CBATeam
 [ACE3](https://github.com/acemod/ACE3) is fully supported. 
 
 # Releases
-The latest official release is available from the STEAM WORKSHOP. <-- LINK HERE
+The latest official release is available from the [STEAM WORKSHOP](https://steamcommunity.com/sharedfiles/filedetails/?id=1858075458).
