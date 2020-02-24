@@ -5,6 +5,12 @@ Event handlers is a framework where code is triggered when some event occurs. Th
 The new event handlers are added via the [CBA mod interface](https://github.com/CBATeam/CBA_A3/wiki/Extended-Eventhandlers). Follow the link for further documentation.  Below is a list of unique LAMBS Danger FSM handlers: 
 
 ### LAMBS specific event handlers
+OncheckBody
+OnArtilleryCalled
+OnAssess
+OnContact
+OnPanic
+OnInformationShared
 
 
 ### Example of use
