@@ -11,12 +11,14 @@ The new event handlers are added via the [CBA mod interface](https://github.com/
 * OnContact
 * OnPanic
 * OnInformationShared
-***
-
-
 
 ### Example of use
-
+```sqf
+["lambs_danger_OnPanic", {
+    params ["_unit", "_group"];
+    hint format ["%1 from group %2 has Panic!", name _unit, _group];
+}] call CBA_fnc_addEventHandler;
+```
 
 ### Pre-2.0 variables
 If you came to the mod before CBA implementation, you may be familiar with the group variable "lambs_code". This is now defunct and deprecated having been replaced by the event handlers demonstrated above. 
