@@ -3,7 +3,10 @@ Event handlers are a framework where code is triggered when some event occurs. T
 All Lambs Danger Events are **Local** to where the Unit
 
 ### CBA Event handlers
-The new event handlers are added via the [CBA mod interface](https://github.com/CBATeam/CBA_A3/wiki/Extended-Eventhandlers). Follow the link for further documentation.  Below is a list of unique LAMBS Danger FSM handlers: 
+Event handlers are added via the [CBA mod interface](https://github.com/CBATeam/CBA_A3/wiki/Extended-Eventhandlers).
+
+### BIS Scripted Event handlers
+If you want Targeted Events for only the Unit or Group that is effected you can add that via [BIS SciptedEventHandlers](https://community.bistudio.com/wiki/BIS_fnc_addScriptedEventHandler)
 
 ### LAMBS specific event handlers
 Name | Arguments | Description  
@@ -16,11 +19,19 @@ lambs_danger_OnPanic | _unit `<Object>`, _groupOfUnit `<Group>` | Called when a 
 lambs_danger_OnInformationShared | _unit `<Object>`, _groupOfUnit `<Group>`, _target `<Object>`, _groups `<Array<Groups>>` | Called when a Unit Shares Informations
 
 ### Example of use
+#### CBA Event handlers
 ```sqf
 ["lambs_danger_OnPanic", {
     params ["_unit", "_group"];
     _unit playAction "Surrender";
 }] call CBA_fnc_addEventHandler;
+```
+#### BIS Scripted Event handlers
+```sqf
+[bob, "lambs_danger_OnPanic", {
+    params ["_unit", "_group"];
+    _unit playAction "Surrender";
+}] call BIS_fnc_addScriptedEventHandler;
 ```
 
 ### Pre-2.0 variables
