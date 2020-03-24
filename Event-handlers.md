@@ -6,7 +6,7 @@ All Lambs Danger Events are **Local** to where the Unit
 Event handlers are added via the [CBA mod interface](https://github.com/CBATeam/CBA_A3/wiki/Extended-Eventhandlers).
 
 ### BIS Scripted Event handlers
-If you want Targeted Events for only the Unit or Group that is effected you can add that via [BIS SciptedEventHandlers](https://community.bistudio.com/wiki/BIS_fnc_addScriptedEventHandler)
+If you want Targeted Events for only the Unit or Group that is effected you can add that via [BIS SciptedEventHandlers](https://community.bistudio.com/wiki/BIS_fnc_addScriptedEventHandler) Requires: 2.4.0
 
 ### LAMBS specific event handlers
 Name | Arguments | Description  
@@ -27,6 +27,7 @@ lambs_danger_OnInformationShared | _unit `<Object>`, _groupOfUnit `<Group>`, _ta
 }] call CBA_fnc_addEventHandler;
 ```
 #### BIS Scripted Event handlers
+Requires: 2.4.0
 ```sqf
 [bob, "lambs_danger_OnPanic", {
     params ["_unit", "_group"];
