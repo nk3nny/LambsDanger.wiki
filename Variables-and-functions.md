@@ -1,6 +1,7 @@
 # LAMBS Danger FSM - variables and functions
 The mod adds a few unique variables to individual units and groups to read information and to enable control.
 
+## Variables
 ### Group variables
 Group leaders are equipped with an extra layer of AI. The group or tactical assessment component covers such things as calling for artillery, coordinated building assaults, hiding from tanks or airplanes, remanning static weapons, scanning with binoculars, and additional levels of extra-group communication.
 
@@ -10,7 +11,6 @@ Group leaders are equipped with an extra layer of AI. The group or tactical asse
 The enhanced behaviours of the mod are easily toggled. The unit FSM may be dynamically deactivated during play. The individual AI handles such things as entering buildings, the reaction state to combat, panicking and various other core LAMBS Danger FSM features.
 
 `<unit> setVariable ["lambs_danger_disableAI",true];`
-
 
 ### Formation variable
 With the group AI active it is possible to configure formation changes on first contact. The formation change is run on the 'Contact' event. Possible uses could be to change the unit from a patrolling formation to a CQC mode, or some other preferred variation.
@@ -24,9 +24,9 @@ Documentation for most of the functions can be read from the GitHub itself. The 
 
 **WARNING!** TaskX Functions, Waypoints, and Modules must be Executed where the AI is local, and the AI must stay on that client.
 
-##### taskArtillery
+#### taskArtillery
 Performs artillery strike at location. Artillery strike has a cone-like 'beaten zone'
-###### Arguments:
+##### Arguments:
 0: Artillery unit <OBJECT>  
 1: Position targeted <ARRAY>  
 2: Caller of strike <OBJECT>  
@@ -37,17 +37,17 @@ Performs artillery strike at location. Artillery strike has a cone-like 'beaten 
 [cannonbob, getPos angryJoe, bob] spawn lambs_wp_fnc_taskArtillery;
 ```
 
-##### taskArtilleryRegister
+#### taskArtilleryRegister
 Register units as ready artillery pieces
-###### Arguments:
+##### Arguments:
 0: Group to check either unit <OBJECT> or group <GROUP>  
 ```sqf
 [group bob] call lambs_wp_fnc_taskArtilleryRegister;
 ```
 
-##### taskAssault
+#### taskAssault
 AI Rushes heedlessly to position with an option to be in forced retreat
-###### Arguments:
+##### Arguments:
 0: Unit fleeing <OBJECT>  
 1: Destination <ARRAY>  
 2: Forced retreat, default false <BOOL>  
@@ -58,9 +58,9 @@ AI Rushes heedlessly to position with an option to be in forced retreat
 [bob, getPos angryJoe] spawn lambs_wp_fnc_taskAssault;
 ```
 
-##### taskCamp
+#### taskCamp
 Sets the team in camp like behaviour, Larger groups will set out patrols, Turrets may be manned, and Some buildings may be garrisoned
-###### Arguments:
+##### Arguments:
 0: Group performing action, either unit <OBJECT> or group <GROUP>  
 1: Central position camp should be made, <ARRAY>  
 2: Range of patrols and turrets found, default is 50 meters <NUMBER>  
@@ -69,9 +69,9 @@ Sets the team in camp like behaviour, Larger groups will set out patrols, Turret
 [bob, getPos bob, 50] call lambs_wp_fnc_taskCamp;
 ```
 
-##### taskCQB
+#### taskCQB
 Close Combat Module lets AI Group identifies buildings, Clears them methodically, marks building safe, moves to next building and, repeat until no buildings left
-###### Arguments:
+##### Arguments:
 0: Group performing action, either unit <OBJECT> or group <GROUP>  
 1: Position targeted <ARRAY>  
 2: Radius of search, default 50 <NUMBER>  
@@ -82,9 +82,9 @@ Close Combat Module lets AI Group identifies buildings, Clears them methodically
 [bob, getPos angryJoe, 50] spawn lambs_wp_fnc_taskCQB;
 ```
 
-##### taskGarrison
+#### taskGarrison
 The AI will take up building positions and man static weapons within a set range. Units will remain static until a triggered, the trigger may be taking damage, shooting weapons, or being near an enemy fire.
-###### Arguments:
+##### Arguments:
 0: Group performing action, either unit <OBJECT> or group <GROUP>
 1: Position to occupy, default group location <ARRAY or OBJECT>
 2: Range of tracking, default is 50 meters <NUMBER>
@@ -94,10 +94,10 @@ The AI will take up building positions and man static weapons within a set range
 [bob, bob, 50] call lambs_wp_fnc_taskGarrison;
 ```
 
-##### taskPatrol  
+#### taskPatrol  
 Simple dynamic patrol script by nkenny
 Suitable for infantry units (not so much vehicles, boats or air-- that will have to wait!)
-###### Arguments:
+##### Arguments:
 0: Group performing action, either unit <OBJECT> or group <GROUP>  
 1: Position being searched, default group position <OBJECT or ARRAY>  
 2: Range of tracking, default is 200 meters <NUMBER>  
@@ -107,18 +107,18 @@ Suitable for infantry units (not so much vehicles, boats or air-- that will have
 [bob, 500] call lambs_wp_fnc_taskPatrol;
 ```
 
-##### taskReset
+#### taskReset
 A Function which resets units, canceling garrisons, waypoints an all animation phases
-###### Arguments:
+##### Arguments:
 0: Group performing action, either unit <OBJECT> or group <GROUP>
 ```sqf
 [bob] call lambs_wp_fnc_taskReset;
 ```
 ---
-#### Search Functions
-##### taskRush
+### Search Functions
+#### taskRush
 The AI will move with perfect knowledge towards any player unit within range.  While not fearless, the AI is very aggressive and will enter buildings. The AI will know the player location but not targeting information-- the AI must still locate the enemy to start shooting.  Perfect for Black Hawk Down style scenarios or mad dashes through Tanoan jungles. Or both!
-###### Arguments:
+##### Arguments:
 0: Group performing action, either unit <OBJECT> or group <GROUP>  
 1: Range of tracking, default is 500 meters <NUMBER>  
 2: Delay of cycle, default 15 seconds <NUMBER>  
@@ -129,9 +129,9 @@ The AI will move with perfect knowledge towards any player unit within range.  W
 [bob, 500] spawn lambs_wp_fnc_taskRush;
 ```
 
-##### taskHunt
+#### taskHunt
 An LRRP patrol style script that has the unit slowly patrol in an area which gradually centers on the nearest player, within the defined range. Good for having patrols that must absolutely trigger or when you need to be careful with your AI resources and want only a single patrol which will generate some heat.
-###### Arguments:
+##### Arguments:
 0: Group performing action, either unit <OBJECT> or group <GROUP>  
 1: Range of tracking, default is 500 meters <NUMBER>  
 2: Delay of cycle, default 15 seconds <NUMBER>  
@@ -142,9 +142,9 @@ An LRRP patrol style script that has the unit slowly patrol in an area which gra
 [bob, 500] spawn lambs_wp_fnc_taskHunt;
 ```
 
-##### taskCreep
+#### taskCreep
 Have the AI stalk, raptor style, the player forces. The group will attempt to move as close as possible before unleashing a hailstorm of fire. Sneaky, stealthy and quite scary.
-###### Arguments:
+##### Arguments:
 0: Group performing action, either unit <OBJECT> or group <GROUP>  
 1: Range of tracking, default is 500 meters <NUMBER>  
 2: Delay of cycle, default 15 seconds <NUMBER>  
