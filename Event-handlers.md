@@ -2,19 +2,19 @@
 Event handlers are a framework where code is triggered when some event occurs. The vanilla game comes with a [large number](https://community.bistudio.com/wiki/Arma_3:_Event_Handlers) and LAMBS Danger FSM extends this further.
 All Lambs Danger Events are **Local** to where the Unit
 
-### CBA Event handlers
+## CBA Event handlers
 Event handlers are added via the [CBA mod interface](https://github.com/CBATeam/CBA_A3/wiki/Extended-Eventhandlers).
 
-### BIS Scripted Event handlers
+## BIS Scripted Event handlers
 If you want Targeted Events for only the Unit or Group that is effected you can add that via [BIS SciptedEventHandlers](https://community.bistudio.com/wiki/BIS_fnc_addScriptedEventHandler) Requires: 2.4.0
 
-### LAMBS specific event handlers
+## LAMBS specific event handlers
 Name | Arguments | Description  
 ---|---|---
 lambs_danger_OnCheckBody | _unit `<Object>`, _groupOfUnit `<Group>`, _body `<Object>` | Called when a Units Checks a Body
 lambs_danger_OnArtilleryCalled | _unitThatCalledArtillery `<Object>`, _groupOfUnit `<Group>`, _ArtilleryGun `<Object>`, _TargetPosition `<Array<Number>>` | Called when a Squad Leader Calls Artillery Support
 lambs_danger_OnAssess | _unit `<Object>`, _groupOfUnit `<Group>`, _enemys `<Array<Object>>` | Called when a Leader assess the current Situation
-lambs_danger_OnContact | _unit `<Object>`, _groupOfUnit `<Group>`, _target `<Object>`| Called when a Leader gets into Contact 
+lambs_danger_OnContact | _unit `<Object>`, _groupOfUnit `<Group>`, _target `<Object>`| Called when a Leader gets into Contact
 lambs_danger_OnPanic | _unit `<Object>`, _groupOfUnit `<Group>` | Called when a Unit falls into the Panic State
 lambs_danger_OnInformationShared | _unit `<Object>`, _groupOfUnit `<Group>`, _target `<Object>`, _groups `<Array<Groups>>` | Called when a Unit Shares Informations
 
@@ -35,5 +35,5 @@ Requires: 2.4.0
 }] call BIS_fnc_addScriptedEventHandler;
 ```
 
-### Pre-2.0 variables
-If you came to the mod before CBA implementation, you may be familiar with the group variable "lambs_code". This is now defunct and deprecated having been replaced by the event handlers demonstrated above. 
+## Pre-2.0 variables
+If you came to the mod before CBA implementation, you may be familiar with the group variable "lambs_code". This is now defunct and deprecated having been replaced by the event handlers demonstrated above.
