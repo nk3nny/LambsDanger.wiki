@@ -55,7 +55,7 @@ AI Rushes heedlessly to position with an option to be in forced retreat
 4: Update cycle, default 2 <NUMBER>  
 5: Is Called for Waypoint, default false <BOOLEAN>  
 ```sqf
-[bob, getPos angryJoe] call lambs_wp_fnc_taskAssault;
+[bob, getPos angryJoe] spawn lambs_wp_fnc_taskAssault;
 ```
 
 ##### taskCamp
@@ -79,7 +79,7 @@ Close Combat Module lets AI Group identifies buildings, Clears them methodically
 4: Area the AI Camps in, default [] <ARRAY>  
 5: Is Called for Waypoint, default false <BOOL>
 ```sqf
-[bob, getPos angryJoe, 50] call lambs_wp_fnc_taskCQB;
+[bob, getPos angryJoe, 50] spawn lambs_wp_fnc_taskCQB;
 ```
 
 ##### taskGarrison
