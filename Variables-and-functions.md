@@ -27,12 +27,12 @@ Documentation for most of the functions can be read from the GitHub itself. The 
 ##### taskArtillery
 Performs artillery strike at location. Artillery strike has a cone-like 'beaten zone'
 ###### Arguments:
-0: Artillery unit <OBJECT>
-1: Position targeted <ARRAY>
-2: Caller of strike <OBJECT>
-3: Rounds fired, default 3 - 7 <NUMBER>
-4: Dispersion accuracy, default 100 <NUMBER>
-5: Skip Check Rounds default false <BOOLEAN>
+0: Artillery unit <OBJECT>  
+1: Position targeted <ARRAY>  
+2: Caller of strike <OBJECT>  
+3: Rounds fired, default 3 - 7 <NUMBER>  
+4: Dispersion accuracy, default 100 <NUMBER>  
+5: Skip Check Rounds default false <BOOLEAN>  
 ```
 [cannonbob, getPos angryJoe, bob] spawn lambs_wp_fnc_taskArtillery;
 ```
@@ -61,10 +61,10 @@ AI Rushes heedlessly to position with an option to be in forced retreat
 ##### taskCamp
 Sets the team in camp like behaviour, Larger groups will set out patrols, Turrets may be manned, and Some buildings may be garrisoned
 ###### Arguments:
-0: Group performing action, either unit <OBJECT> or group <GROUP>
-1: Central position camp should be made, <ARRAY>
-2: Range of patrols and turrets found, default is 50 meters <NUMBER>
-3: Area the AI Camps in, default [] <ARRAY>
+0: Group performing action, either unit <OBJECT> or group <GROUP>  
+1: Central position camp should be made, <ARRAY>  
+2: Range of patrols and turrets found, default is 50 meters <NUMBER>  
+3: Area the AI Camps in, default [] <ARRAY>  
 ```
 [bob, getPos bob, 50] call lambs_wp_fnc_taskCamp;
 ```
@@ -72,11 +72,11 @@ Sets the team in camp like behaviour, Larger groups will set out patrols, Turret
 ##### taskCQB
 Close Combat Module lets AI Group identifies buildings, Clears them methodically, marks building safe, moves to next building and, repeat until no buildings left
 ###### Arguments:
-0: Group performing action, either unit <OBJECT> or group <GROUP>
-1: Position targeted <ARRAY>
-2: Radius of search, default 50 <NUMBER>
-3: Delay of cycle, default 21 seconds <NUMBER>
-4: Area the AI Camps in, default [] <ARRAY>
+0: Group performing action, either unit <OBJECT> or group <GROUP>  
+1: Position targeted <ARRAY>  
+2: Radius of search, default 50 <NUMBER>  
+3: Delay of cycle, default 21 seconds <NUMBER>  
+4: Area the AI Camps in, default [] <ARRAY>  
 5: Is Called for Waypoint, default false <BOOL>
 ```
 [bob, getPos angryJoe, 50] call lambs_wp_fnc_taskCQB;
@@ -98,10 +98,10 @@ The AI will take up building positions and man static weapons within a set range
 Simple dynamic patrol script by nkenny
 Suitable for infantry units (not so much vehicles, boats or air-- that will have to wait!)
 ###### Arguments:
-0: Group performing action, either unit <OBJECT> or group <GROUP>
-1: Position being searched, default group position <OBJECT or ARRAY>
-2: Range of tracking, default is 200 meters <NUMBER>
-3: Waypoint Count, default 4  <NUMBER>
+0: Group performing action, either unit <OBJECT> or group <GROUP>  
+1: Position being searched, default group position <OBJECT or ARRAY>  
+2: Range of tracking, default is 200 meters <NUMBER>  
+3: Waypoint Count, default 4  <NUMBER>  
 4: Area the AI Camps in, default [] <ARRAY>
 ```
 [bob, 500] call lambs_wp_fnc_taskPatrol;
@@ -119,13 +119,12 @@ A Function which resets units, canceling garrisons, waypoints an all animation p
 ##### taskRush
 The AI will move with perfect knowledge towards any player unit within range.  While not fearless, the AI is very aggressive and will enter buildings. The AI will know the player location but not targeting information-- the AI must still locate the enemy to start shooting.  Perfect for Black Hawk Down style scenarios or mad dashes through Tanoan jungles. Or both!
 ###### Arguments:
-0: Group performing action, either unit <OBJECT> or group <GROUP>
-0: Group performing action, either unit <OBJECT> or group <GROUP>
-1: Range of tracking, default is 500 meters <NUMBER>
-2: Delay of cycle, default 15 seconds <NUMBER>
-3: Area the AI Camps in, default [] <ARRAY>
-4: Center Position, if no position or Empty Array is given it uses the Group as Center and updates the position every Cycle, default [] <ARRAY>
-5: Only Players, default true <BOOL>
+0: Group performing action, either unit <OBJECT> or group <GROUP>  
+1: Range of tracking, default is 500 meters <NUMBER>  
+2: Delay of cycle, default 15 seconds <NUMBER>  
+3: Area the AI Camps in, default [] <ARRAY>  
+4: Center Position, if no position or Empty Array is given it uses the Group as Center and updates the position every Cycle, default [] <ARRAY>  
+5: Only Players, default true <BOOL>  
 ```
 [bob, 500] spawn lambs_wp_fnc_taskRush;
 ```
@@ -133,11 +132,11 @@ The AI will move with perfect knowledge towards any player unit within range.  W
 ##### taskHunt
 An LRRP patrol style script that has the unit slowly patrol in an area which gradually centers on the nearest player, within the defined range. Good for having patrols that must absolutely trigger or when you need to be careful with your AI resources and want only a single patrol which will generate some heat.
 ###### Arguments:
-0: Group performing action, either unit <OBJECT> or group <GROUP>
-1: Range of tracking, default is 500 meters <NUMBER>
-2: Delay of cycle, default 15 seconds <NUMBER>
-3: Area the AI Camps in, default [] <ARRAY>
-4: Center Position, if no position or Empty Array is given it uses the Group as Center and updates the position every Cycle, default [] <ARRAY>
+0: Group performing action, either unit <OBJECT> or group <GROUP>  
+1: Range of tracking, default is 500 meters <NUMBER>  
+2: Delay of cycle, default 15 seconds <NUMBER>  
+3: Area the AI Camps in, default [] <ARRAY>  
+4: Center Position, if no position or Empty Array is given it uses the Group as Center and updates the position every Cycle, default [] <ARRAY>  
 5: Only Players, default true <BOOL>
 ```
 [bob, 500] spawn lambs_wp_fnc_taskHunt;
@@ -146,11 +145,11 @@ An LRRP patrol style script that has the unit slowly patrol in an area which gra
 ##### taskCreep
 Have the AI stalk, raptor style, the player forces. The group will attempt to move as close as possible before unleashing a hailstorm of fire. Sneaky, stealthy and quite scary.
 ###### Arguments:
-0: Group performing action, either unit <OBJECT> or group <GROUP>
-1: Range of tracking, default is 500 meters <NUMBER>
-2: Delay of cycle, default 15 seconds <NUMBER>
-3: Area the AI Camps in, default [] <ARRAY>
-4: Center Position, if no position or Empty Array is given it uses the Group as Center and updates the position every Cycle, default [] <ARRAY>
+0: Group performing action, either unit <OBJECT> or group <GROUP>  
+1: Range of tracking, default is 500 meters <NUMBER>  
+2: Delay of cycle, default 15 seconds <NUMBER>  
+3: Area the AI Camps in, default [] <ARRAY>  
+4: Center Position, if no position or Empty Array is given it uses the Group as Center and updates the position every Cycle, default [] <ARRAY>  
 5: Only Players, default true <BOOL>
 ```
 [bob, 500] spawn lambs_wp_fnc_taskCreep;
