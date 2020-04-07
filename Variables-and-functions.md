@@ -33,7 +33,7 @@ Performs artillery strike at location. Artillery strike has a cone-like 'beaten 
 3: Rounds fired, default 3 - 7 <NUMBER>  
 4: Dispersion accuracy, default 100 <NUMBER>  
 5: Skip Check Rounds default false <BOOLEAN>  
-```
+```sqf
 [cannonbob, getPos angryJoe, bob] spawn lambs_wp_fnc_taskArtillery;
 ```
 
@@ -41,7 +41,7 @@ Performs artillery strike at location. Artillery strike has a cone-like 'beaten 
 Register units as ready artillery pieces
 ###### Arguments:
 0: Group to check either unit <OBJECT> or group <GROUP>  
-```
+```sqf
 [group bob] call lambs_wp_fnc_taskArtilleryRegister;
 ```
 
@@ -54,7 +54,7 @@ AI Rushes heedlessly to position with an option to be in forced retreat
 3: Distance threshold, default 10 <NUMBER>  
 4: Update cycle, default 2 <NUMBER>  
 5: Is Called for Waypoint, default false <BOOLEAN>  
-```
+```sqf
 [bob, getPos angryJoe] call lambs_wp_fnc_taskAssault;
 ```
 
@@ -65,7 +65,7 @@ Sets the team in camp like behaviour, Larger groups will set out patrols, Turret
 1: Central position camp should be made, <ARRAY>  
 2: Range of patrols and turrets found, default is 50 meters <NUMBER>  
 3: Area the AI Camps in, default [] <ARRAY>  
-```
+```sqf
 [bob, getPos bob, 50] call lambs_wp_fnc_taskCamp;
 ```
 
@@ -78,7 +78,7 @@ Close Combat Module lets AI Group identifies buildings, Clears them methodically
 3: Delay of cycle, default 21 seconds <NUMBER>  
 4: Area the AI Camps in, default [] <ARRAY>  
 5: Is Called for Waypoint, default false <BOOL>
-```
+```sqf
 [bob, getPos angryJoe, 50] call lambs_wp_fnc_taskCQB;
 ```
 
@@ -90,7 +90,7 @@ The AI will take up building positions and man static weapons within a set range
 2: Range of tracking, default is 50 meters <NUMBER>
 3: Area the AI Camps in, default [] <ARRAY>
 4: Exit Conditions that breaks a Unit free (-2 Random, -1 All, 0 Hit, 1 Fired, 2 FiredNear), default -2 <BOOL>
-```
+```sqf
 [bob, bob, 50] call lambs_wp_fnc_taskGarrison;
 ```
 
@@ -103,7 +103,7 @@ Suitable for infantry units (not so much vehicles, boats or air-- that will have
 2: Range of tracking, default is 200 meters <NUMBER>  
 3: Waypoint Count, default 4  <NUMBER>  
 4: Area the AI Camps in, default [] <ARRAY>
-```
+```sqf
 [bob, 500] call lambs_wp_fnc_taskPatrol;
 ```
 
@@ -111,7 +111,7 @@ Suitable for infantry units (not so much vehicles, boats or air-- that will have
 A Function which resets units, canceling garrisons, waypoints an all animation phases
 ###### Arguments:
 0: Group performing action, either unit <OBJECT> or group <GROUP>
-```
+```sqf
 [bob] call lambs_wp_fnc_taskReset;
 ```
 ---
@@ -125,7 +125,7 @@ The AI will move with perfect knowledge towards any player unit within range.  W
 3: Area the AI Camps in, default [] <ARRAY>  
 4: Center Position, if no position or Empty Array is given it uses the Group as Center and updates the position every Cycle, default [] <ARRAY>  
 5: Only Players, default true <BOOL>  
-```
+```sqf
 [bob, 500] spawn lambs_wp_fnc_taskRush;
 ```
 
@@ -138,7 +138,7 @@ An LRRP patrol style script that has the unit slowly patrol in an area which gra
 3: Area the AI Camps in, default [] <ARRAY>  
 4: Center Position, if no position or Empty Array is given it uses the Group as Center and updates the position every Cycle, default [] <ARRAY>  
 5: Only Players, default true <BOOL>
-```
+```sqf
 [bob, 500] spawn lambs_wp_fnc_taskHunt;
 ```
 
@@ -151,7 +151,7 @@ Have the AI stalk, raptor style, the player forces. The group will attempt to mo
 3: Area the AI Camps in, default [] <ARRAY>  
 4: Center Position, if no position or Empty Array is given it uses the Group as Center and updates the position every Cycle, default [] <ARRAY>  
 5: Only Players, default true <BOOL>
-```
+```sqf
 [bob, 500] spawn lambs_wp_fnc_taskCreep;
 ```
 
