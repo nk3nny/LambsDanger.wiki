@@ -105,7 +105,7 @@ Suitable for infantry units (not so much vehicles, boats or air-- that will have
 4: Area the AI Camps in, default [] <ARRAY>
 5: Dynamic patrol pattern, default false <BOOL>
 ```sqf
-[bob, 500] call lambs_wp_fnc_taskPatrol;
+[bob, bob, 500] call lambs_wp_fnc_taskPatrol;
 ```
 
 #### taskReset
