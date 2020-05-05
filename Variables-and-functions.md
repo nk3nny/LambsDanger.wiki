@@ -89,7 +89,7 @@ The AI will take up building positions and man static weapons within a set range
 1: Position to occupy, default group location <ARRAY or OBJECT>
 2: Range of tracking, default is 50 meters <NUMBER>
 3: Area the AI Camps in, default [] <ARRAY>
-4: Exit Conditions that breaks a Unit free (-2 Random, -1 All, 0 Hit, 1 Fired, 2 FiredNear), default -2 <BOOL>
+4: Exit Conditions that breaks a Unit free (-2 Random, -1 All, 0 Hit, 1 Fired, 2 FiredNear, 3 None), default -2 <BOOL>
 ```sqf
 [bob, bob, 50] call lambs_wp_fnc_taskGarrison;
 ```
