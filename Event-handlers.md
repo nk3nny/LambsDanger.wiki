@@ -17,6 +17,7 @@ lambs_danger_OnAssess | _unit `<Object>`, _groupOfUnit `<Group>`, _enemys `<Arra
 lambs_danger_OnContact | _unit `<Object>`, _groupOfUnit `<Group>`, _target `<Object>`| Called when a Leader gets into Contact
 lambs_danger_OnPanic | _unit `<Object>`, _groupOfUnit `<Group>` | Called when a Unit falls into the Panic State
 lambs_danger_OnInformationShared | _unit `<Object>`, _groupOfUnit `<Group>`, _target `<Object>`, _groups `<Array<Groups>>` | Called when a Unit Shares Informations
+lambs_danger_OnFleeing | _unit `<Object>`, _groupOfUnit `<Group>` | Called when a Unit falls into a Fleeing State
 
 ### Example of use
 #### CBA Event handlers
