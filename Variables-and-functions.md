@@ -65,8 +65,8 @@ Sets the team in camp like behaviour, Larger groups will set out patrols, Turret
 1: Central position camp should be made, `<ARRAY>`  
 2: Range of patrols and turrets found, default is 50 meters `<NUMBER>`  
 3: Area the AI Camps in, default [] `<ARRAY>`  
-4: Teleport `<BOOL>`  
-5: Patrol `<BOOL>`  
+4: Teleport Units to Position `<BOOL>`  
+5: Partial group Patrols the Area `<BOOL>`  
 ```sqf
 [bob, getPos bob, 50] call lambs_wp_fnc_taskCamp;
 ```
@@ -91,10 +91,10 @@ The AI will take up building positions and man static weapons within a set range
 1: Position to occupy, default group location `<ARRAY or OBJECT>`  
 2: Range of tracking, default is 50 meters `<NUMBER>`  
 3: Area the AI Camps in, default [] `<ARRAY>`  
-4: Teleprt Units to Position `<BOOL>`  
+4: Teleport Units to Position `<BOOL>`  
 5: Sort Based on Height `<BOOL>`  
 6: Exit Conditions that breaks a Unit free (-2 Random, -1 All, 0 Hit, 1 Fired, 2 FiredNear), default -2 `<NUMBER>`  
-7: Patrol `<BOOL>`  
+7: Partial group Patrols the Area `<BOOL>`  
 ```sqf
 [bob, bob, 50] call lambs_wp_fnc_taskGarrison;
 ```
