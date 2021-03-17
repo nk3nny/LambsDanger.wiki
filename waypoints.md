@@ -1,11 +1,8 @@
-
-## Waypoints and task modules
-Documentation for most of the functions can be read from the GitHub itself. The header for each mod includes a description and example of use. Among the _public_ and more utilitarian functions are those pertaining to the unique waypoints added by the mod.  These are described below:
+# LAMBS Danger FSM - waypoints and task modules
+This section describes waypoint module functions. For other functions, most of the documentation can be read directly from the GitHub code. The header for each mod includes a description and example of use. Among the _public_ and more utilitarian functions are those pertaining to the unique waypoints added by the mod.  These are described below:
 
 ***
-
 **WARNING!** TaskX Functions, Waypoints, and Modules must be Executed where the AI is local, and the AI must stay on that client.
-
 ***
 
 ### taskArtillery
