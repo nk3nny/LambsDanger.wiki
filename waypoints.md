@@ -2,7 +2,8 @@
 This section describes waypoint module functions. For other functions, most of the documentation can be read directly from the GitHub code. The header for each mod includes a description and example of use. Among the _public_ and more utilitarian functions are those pertaining to the unique waypoints added by the mod.  These are described below:
 
 ***
-**WARNING!** TaskX Functions, Waypoints, and Modules must be Executed where the AI is local, and the AI must stay on that client.
+**WARNING!**    
+TaskX Functions, Waypoints, and Modules must be executed where the AI is local, and the AI _must_ stay on that client. Groups that use dynamic load balancing for headless clients, should switch that off for units running taskX modules.
 ***
 
 ### taskArtillery
