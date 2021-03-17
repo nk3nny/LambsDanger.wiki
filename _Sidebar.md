@@ -1,11 +1,11 @@
 [Home page](https://github.com/nk3nny/LambsDanger/wiki)
 
-[Variables](https://github.com/nk3nny/LambsDanger/wiki/Variables-and-functions)
+o [Variables](https://github.com/nk3nny/LambsDanger/wiki/variables)
 
-[Variables](https://github.com/nk3nny/LambsDanger/wiki/Variables-and-functions)
+o [Event handlers](https://github.com/nk3nny/LambsDanger/wiki/Event-handlers)
 
-[Event handlers](https://github.com/nk3nny/LambsDanger/wiki/Event-handlers)
+o [Waypoints](https://github.com/nk3nny/LambsDanger/wiki/waypoints)
 
-[Future goals](https://github.com/nk3nny/LambsDanger/wiki/Future-goals)
+o [Future goals](https://github.com/nk3nny/LambsDanger/wiki/Future-goals)
 
-[Development Team](https://github.com/nk3nny/LambsDanger/wiki/Development-team)
+o [Development Team](https://github.com/nk3nny/LambsDanger/wiki/Development-team)
