@@ -16,8 +16,32 @@ With the group AI active it is possible to configure formation changes on first 
 
 `<group> setVariable ["lambs_danger_dangerFormation", "FILE"];`
 
-## Functions
-Documentation for most of the functions can be read from the GitHub itself. The header for each mod includes a description and example of use. Among the _public_ and more utilitarian functions are those pertaining to the unique waypoints added by the mod.  These are described below:
+***
+## Tactics and contacts
+_NB: These variables will only come into play at version 2.5 or later._
+Check these variables to determine if a unit is currently executing a group tactic or how long the contact state will last:   
 
-## Eventhandlers
-LAMBS danger.fsm adds many new event handlers to a CBA framework. Look to the sidebar for a full-on description.
+` <group> getVariable "lambs_danger_isExecutingTactic"`   
+` <group> getVariable "lambs_danger_contact"`   
+
+***
+## Debug variables
+_NB: These variables will only come into play at version 2.5 or later._
+
+### FSM Danger cause data
+Checking this variable will give the current FSM data that the AI is responding to. 
+
+`<unit> getVariable "FSMDangerCauseData"`
+> ##### returns `<ARRAY>`:
+> 0: Cause of danger `<NUMBER>`    
+> 1: Position of Danger `<ARRAY>`     
+> 2: Danger lasting until `<NUMBER>`  
+> 3: Dangerous object `<OBJECT>`  (OBS: is sometimes `objNull`)  
+
+
+### Feedback
+The following three variables will report various information about the unit and group tasks:  
+` <unit> getVariable "lambs_main_currentTarget"`  
+` <unit> getVariable "lambs_main_currentTask"`   
+` <group> getVariable "lambs_main_currentTactic"`   
+
