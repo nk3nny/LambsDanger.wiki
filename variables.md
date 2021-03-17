@@ -31,7 +31,7 @@ _NB: These variables will only come into play at version 2.5 or later._
 ### FSM Danger cause data
 Checking this variable will give the current FSM data that the AI is responding to. 
 
-`<unit> getVariable "FSMDangerCauseData"`
+`<unit> getVariable "lambs_main_FSMDangerCauseData"`
 > ##### returns `<ARRAY>`:
 > 0: Cause of danger `<NUMBER>`    
 > 1: Position of Danger `<ARRAY>`     
