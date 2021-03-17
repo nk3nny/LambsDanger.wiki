@@ -1,4 +1,4 @@
-# LAMBS Danger FSM - variables
+# LAMBS Danger FSM - Unit and Group Variables
 The mod adds a few unique variables to individual units and groups to read information and to enable control.
 
 ## Variables
