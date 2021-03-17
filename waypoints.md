@@ -16,7 +16,7 @@ Performs artillery strike at location. Artillery strike has a cone-like 'beaten 
 > 4: Dispersion accuracy, default 100 `<NUMBER>`  
 > 5: Skip Check Rounds default false `<BOOLEAN>`  
 ```sqf
-[cannonbob, getPos angryJoe, bob] spawn lambs_wp_fnc_taskArtillery;
+[cannonBob, getPos angryJoe, bob] spawn lambs_wp_fnc_taskArtillery;
 ```
 
 ### taskArtilleryRegister
