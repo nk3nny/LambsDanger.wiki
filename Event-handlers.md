@@ -3,7 +3,7 @@ Event handlers are a framework where code is triggered when some event occurs. T
 All Lambs Danger Events are _local_ to the unit.
 
 ## CBA Event handlers
-Event handlers are added via the [CBA mod interface](https://github.com/CBATeam/CBA_A3/wiki/Custom-Events-System).
+Event handlers are added via the [CBA Eventhandler Interface](https://github.com/CBATeam/CBA_A3/wiki/Custom-Events-System).
 
 ## BIS Scripted Event handlers
 If you want Targeted Events for only the Unit or Group that is effected you can add that via [BIS SciptedEventHandlers](https://community.bistudio.com/wiki/BIS_fnc_addScriptedEventHandler) Requires: 2.4.0
