@@ -17,8 +17,21 @@ With the group AI active it is possible to configure formation changes on first 
 `<group> setVariable ["lambs_danger_dangerFormation", "FILE"];`
 
 ***
+## Reinforcements
+Reinforcing groups will make simple pre-battle assessments and may deploy or pack static weapons, change formations, or other acts of reorganisation. As always, it is non-invasive and is only activated on groups set by the mission maker.
+
+Use is easy. Set a variable on the group, and this unit will now respond when allies within radio communication range call for help. Setting the variable can be done in multiple ways: Either through Zeus modules, Eden settings, or writing it directly to the group.
+
+`<group> setVariable [“lambs_danger_enableGroupReinforce”, true, true];`
+
+Groups with the reinforcement variable set will respond to friendly information sharing events. If the enemy is known, they will move towards that location. If not, they will move to the unit calling for help.
+
+Groups will act with increased autonomy. Based on the distance and visibility of the enemy they will: Adopt formation changes. Shoot flares. Pack and unpack carried static weapons. More types of behaviour will be added in the future. Be aware that the reinforcement feature may override existing waypoints based on the context of the situation.
+
+The level of emergent play can be enhanced by attaching more checks to the eventhandler: “lambs_main_onReinforce”. As per our design philosophy, the default implementation remains seamless. You won’t see AI randomly stealing cars or wandering away from their assigned tasks!
+
+***
 ## Tactics and contacts
-_NB: These variables will only come into play at version 2.5 or later._
 Check these variables to determine if a unit is currently executing a group tactic or how long the contact state will last:   
 
 ` <group> getVariable "lambs_danger_isExecutingTactic"`   
