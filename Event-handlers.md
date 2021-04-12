@@ -1,3 +1,6 @@
+# THIS PAGE IS BEING UPDATED FOR VERSION 2.5.0
+As of 13.04.21.  Check gitHub code for up to date lists. Noting most handlers have been moved to the _MAIN module_. 
+
 # LAMBS Danger FSM - event handlers
 Event handlers are a framework where code is triggered when some event occurs. The vanilla game comes with a [large number](https://community.bistudio.com/wiki/Arma_3:_Event_Handlers) and LAMBS Danger FSM extends this further.
 All Lambs Danger Events are _local_ to the unit.
