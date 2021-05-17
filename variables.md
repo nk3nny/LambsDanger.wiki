@@ -22,7 +22,7 @@ Reinforcing groups will make simple pre-battle assessments and may deploy or pac
 
 Use is easy. Set a variable on the group, and this unit will now respond when allies within radio communication range call for help. Setting the variable can be done in multiple ways: Either through Zeus modules, Eden settings, or writing it directly to the group.
 
-`<group> setVariable [“lambs_danger_enableGroupReinforce”, true, true];`
+`<group> setVariable ["lambs_danger_enableGroupReinforce", true, true];`
 
 Groups with the reinforcement variable set will respond to friendly information sharing events. If the enemy is known, they will move towards that location. If not, they will move to the unit calling for help.
 
