@@ -19,7 +19,7 @@ An area is always defined as an array. Each task which has an area parameter use
 > b - area Y size / 2 `<NUMBER>`\
 > angle `<NUMBER>`\
 > isRectangle `<BOOLEAN>`\
-> c - area Z size / 2 `<NUMBER>`\
+> c - area Z size / 2 `<NUMBER>`
 
 ## Tasks
 
