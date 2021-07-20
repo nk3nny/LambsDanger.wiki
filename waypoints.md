@@ -5,6 +5,23 @@ This section describes waypoint module functions. For other functions, most of t
 **WARNING!**    
 TaskX Functions, Waypoints, and Modules must be executed where the AI is local, and the AI _must_ stay on that client. Groups that use dynamic load balancing for headless clients, should switch that off for units running taskX modules.
 ***
+## Advanced parameters
+Several tasks have parameters which may need some explanation
+
+### Area
+The area parameter in several task functions is used when the task is being called via a module and will be used to further constrain the area of effect within its given radius. Effectively a sub sum of entities within the specified area of the center of the task will be used in the task.
+
+An area is always defined as an array. Each task which has an area parameter uses the default Arma area definition which is as follows:
+
+`[a, b, angle, isRectangle, c]`
+
+> a - area X size / 2 `<NUMBER>`\
+> b - area Y size / 2 `<NUMBER>`\
+> angle `<NUMBER>`\
+> isRectangle `<BOOLEAN>`\
+> c - area Z size / 2 `<NUMBER>`\
+
+## Tasks
 
 ### taskArtillery
 Performs artillery strike at location. Artillery strike has a cone-like 'beaten zone'
