@@ -92,7 +92,7 @@ The AI will take up building positions and man static weapons within a set range
 > 3: Area the AI Camps in, default [] `<ARRAY>`  
 > 4: Teleport Units to Position `<BOOL>`  
 > 5: Sort Based on Height `<BOOL>`  
-> 6: Exit Conditions that breaks a Unit free (-2 Random, -1 All, 0 Hit, 1 Fired, 2 FiredNear), default -2 `<NUMBER>`  
+> 6: Exit Conditions that breaks a Unit free (-2 Random, -1 All, 0 None, 1 Hit, 2 Fired, 3 FiredNear, 4 Suppressed), default -2 `<NUMBER>`  
 > 7: Sub-group patrols the area  `<BOOL>`  
 ```sqf
 [bob, bob, 50] call lambs_wp_fnc_taskGarrison;
