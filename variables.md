@@ -16,6 +16,11 @@ With the group AI active it is possible to configure formation changes on first 
 
 `<group> setVariable ["lambs_danger_dangerFormation", "FILE"];`
 
+### Has Radio variable
+When a unit shares information about an enemy with nearby groups, they can do so over radio as well. This will effectively increase the range of their report as it will use the radio range set inside the Addon Options menu. It is possible to set the radio flag on a unit as follows.
+
+`<unit> setVariable ["lambs_danger_dangerRadio", true];`
+
 ***
 ## Reinforcements
 Reinforcing groups will make simple pre-battle assessments and may deploy or pack static weapons, change formations, or other acts of reorganisation. As always, it is non-invasive and is only activated on groups set by the mission maker.
