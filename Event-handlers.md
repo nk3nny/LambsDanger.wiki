@@ -1,6 +1,3 @@
-# THIS PAGE IS BEING UPDATED FOR VERSION 2.5.0
-As of 13.04.21.  Check gitHub code for up to date lists. Noting most handlers have been moved to the _MAIN module_. 
-
 # LAMBS Danger FSM - event handlers
 Event handlers are a framework where code is triggered when some event occurs. The vanilla game comes with a [large number](https://community.bistudio.com/wiki/Arma_3:_Event_Handlers) and LAMBS Danger FSM extends this further.
 All Lambs Danger Events are _local_ to the unit.
@@ -9,18 +6,18 @@ All Lambs Danger Events are _local_ to the unit.
 Event handlers are added via the [CBA Eventhandler Interface](https://github.com/CBATeam/CBA_A3/wiki/Custom-Events-System).
 
 ## BIS Scripted Event handlers
-If you want Targeted Events for only the Unit or Group that is effected you can add that via [BIS SciptedEventHandlers](https://community.bistudio.com/wiki/BIS_fnc_addScriptedEventHandler) Requires: 2.4.0
+If you want Targeted Events for only the Unit or Group that is effected you can add that via [BIS SciptedEventHandlers](https://community.bistudio.com/wiki/BIS_fnc_addScriptedEventHandler) Requires: 2.4.0 or later
 
 ## LAMBS specific event handlers
 Name | Arguments | Description  
 ---|---|---
-lambs_danger_OnCheckBody | _unit `<Object>`, _groupOfUnit `<Group>`, _body `<Object>` | Called when a Units Checks a Body
+lambs_main_OnCheckBody | _unit `<Object>`, _groupOfUnit `<Group>`, _body `<Object>` | Called when a Units Checks a Body
 lambs_danger_OnArtilleryCalled | _unitThatCalledArtillery `<Object>`, _groupOfUnit `<Group>`, _ArtilleryGun `<Object>`, _TargetPosition `<Array<Number>>` | Called when a Squad Leader Calls Artillery Support
 lambs_danger_OnAssess | _unit `<Object>`, _groupOfUnit `<Group>`, _enemys `<Array<Object>>` | Called when a Leader assess the current Situation
 lambs_danger_OnContact | _unit `<Object>`, _groupOfUnit `<Group>`, _target `<Object>`| Called when a Leader gets into Contact
-lambs_danger_OnPanic | _unit `<Object>`, _groupOfUnit `<Group>` | Called when a Unit falls into the Panic State
-lambs_danger_OnInformationShared | _unit `<Object>`, _groupOfUnit `<Group>`, _target `<Object>`, _groups `<Array<Groups>>` | Called when a Unit Shares Informations
-lambs_danger_OnFleeing | _unit `<Object>`, _groupOfUnit `<Group>` | Called when a Unit falls into a Fleeing State
+lambs_main_OnPanic | _unit `<Object>`, _groupOfUnit `<Group>` | Called when a Unit falls into the Panic State
+lambs_main_OnInformationShared | _unit `<Object>`, _groupOfUnit `<Group>`, _target `<Object>`, _groups `<Array<Groups>>` | Called when a Unit Shares Informations
+lambs_main_OnFleeing | _unit `<Object>`, _groupOfUnit `<Group>` | Called when a Unit falls into a Fleeing State
 
 ### Example of use
 #### CBA Event handlers
@@ -31,7 +28,7 @@ lambs_danger_OnFleeing | _unit `<Object>`, _groupOfUnit `<Group>` | Called when 
 }] call CBA_fnc_addEventHandler;
 ```
 #### BIS Scripted Event handlers
-Requires: 2.4.0
+Requires: 2.4.0 or later
 ```sqf
 [bob, "lambs_danger_OnPanic", {
     params ["_unit", "_group"];
