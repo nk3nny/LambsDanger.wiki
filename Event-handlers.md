@@ -18,6 +18,7 @@ lambs_danger_OnContact | _unit `<Object>`, _groupOfUnit `<Group>`, _target `<Obj
 lambs_main_OnPanic | _unit `<Object>`, _groupOfUnit `<Group>` | Called when a Unit falls into the Panic State
 lambs_main_OnInformationShared | _unit `<Object>`, _groupOfUnit `<Group>`, _target `<Object>`, _groups `<Array<Groups>>` | Called when a Unit Shares Informations
 lambs_main_OnFleeing | _unit `<Object>`, _groupOfUnit `<Group>` | Called when a Unit falls into a Fleeing State
+lambs_danger_OnReinforce | _unit `<Object>`, _groupOfUnit `<Group>`, _target `<Object>` or `<Array<Number>>` | Called when a Unit is starting reinforcement maneuver
 
 ### Example of use
 #### CBA Event handlers
