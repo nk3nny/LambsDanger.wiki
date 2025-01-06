@@ -108,6 +108,8 @@ Suitable for infantry units (not so much vehicles, boats or air-- that will have
 > 3: Waypoint Count, default 4  `<NUMBER>`  
 > 4: Area the AI Camps in, default [] `<ARRAY>`
 > 5: Dynamic patrol pattern, default false `<BOOL>`
+> 6: enable dynamic reinforcement <BOOL>
+> 7: Teleport group to a randomly selected waypoint <BOOL>
 ```sqf
 [bob, bob, 500] call lambs_wp_fnc_taskPatrol;
 ```
@@ -115,7 +117,9 @@ Suitable for infantry units (not so much vehicles, boats or air-- that will have
 ### taskReset
 A Function which resets units, canceling garrisons, waypoints an all animation phases
 > ##### Arguments:
-> 0: Group performing action, either unit `<OBJECT>` or group `<GROUP>`
+> 0: Group performing action, either unit <OBJECT> or group <GROUP>
+> 1: Soft reset where group variable name is not replaced <BOOL>
+> 2: Reset waypoints in soft reset mode <BOOL>
 ```sqf
 [bob] call lambs_wp_fnc_taskReset;
 ```
