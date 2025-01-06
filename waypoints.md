@@ -165,3 +165,19 @@ Have the AI stalk, raptor style, the player forces. The group will attempt to mo
 ```sqf
 [bob, 500] spawn lambs_wp_fnc_taskCreep;
 ```
+
+### taskDefend
+The group defends a position from buildings and selected cover positions.  
+The group will not leave the area.
+> ##### Arguments:
+> 0: Group performing action, either unit `<OBJECT>` or group `<GROUP>`  
+> 1: Position to defend, default group location `<ARRAY or OBJECT>`  
+> 2: Range the group defends, default is 75 meters `<NUMBER>`  
+> 3: Area the group defends, default [] `<ARRAY>`  
+> 4: Teleport Units to Position `<BOOL>`  
+> 5: Use trees and stones as additional defensive positions, default is TRUE `<BOOL>`  
+> 6: Unit is waiting in ambush, default is TRUE `<BOOL>`  
+> 7: Group sets a sub-unit to Patrol the area `<BOOL>`
+```sqf
+[bob, bob, 50] spawn lambs_wp_fnc_taskDefend;
+```
